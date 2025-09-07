@@ -1,0 +1,16 @@
+{
+  "expectedBrands": [
+    {
+      "id": 1,
+      "brand": "Polo"
+    },
+    {
+      "id": 2, 
+      "brand": "H&M"
+    }
+  ],
+  "brandValidationSchema": {
+    "id": "#number",
+    "brand": "#string"
+  }
+}
